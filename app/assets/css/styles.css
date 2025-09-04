@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@import "tailwindcss-primeui";
+@import "primeicons/primeicons.css";
+@custom-variant dark (&:where(.my-app-dark, .my-app-dark *)); 
+@theme {
+}
+@layer base {
+	#__nuxt {
+		@apply h-full w-full;
+	}
+    body {
+		@apply  h-full w-full text-base;
+	}
+}

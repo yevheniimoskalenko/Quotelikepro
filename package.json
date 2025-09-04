@@ -1,0 +1,33 @@
+{
+  "name": "nuxt-app",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@nuxt/eslint": "1.9.0",
+    "@pinia/nuxt": "^0.11.2",
+    "@primeuix/themes": "^1.2.3",
+    "@primevue/forms": "^4.3.7",
+    "@tailwindcss/vite": "^4.1.12",
+    "eslint": "^9.0.0",
+    "nuxt": "^4.0.3",
+    "pinia": "^3.0.3",
+    "primeicons": "^7.0.0",
+    "primevue": "^4.3.7",
+    "tailwindcss": "4.0.3",
+    "tailwindcss-primeui": "^0.6.1",
+    "vue": "^3.5.20",
+    "vue-router": "^4.5.1",
+    "yup": "^1.7.0"
+  },
+  "packageManager": "pnpm@10.6.2+sha512.47870716bea1572b53df34ad8647b42962bc790ce2bf4562ba0f643237d7302a3d6a8ecef9e4bdfc01d23af1969aa90485d4cebb0b9638fa5ef1daef656f6c1b",
+  "devDependencies": {
+    "@primevue/nuxt-module": "^4.3.7"
+  }
+}
